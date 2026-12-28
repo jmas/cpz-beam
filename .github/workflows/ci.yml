@@ -49,7 +49,7 @@ jobs:
           file target/aarch64-unknown-linux-musl/release/cpz-beam
           file target/aarch64-unknown-linux-musl/release/cpz-beam | grep -q 'ARM aarch64'
           file target/aarch64-unknown-linux-musl/release/cpz-beam | grep -q 'statically linked'
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: cpz-beam-arm64-deb
           path: cpz-beam_*.deb
