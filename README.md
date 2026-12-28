@@ -89,7 +89,7 @@ UDP 1900 and the chosen TCP port and runs as the app user.
 ```sh
 cargo test --all-targets
 cargo run --example mockups    # writes mockups/cpz-beam
-python3 ../gh0st-app-check . cpz-beam_0.1.0_arm64.deb
+python3 ../gh0st-app-check . cpz-beam_0.1.1_arm64.deb
 ```
 
 The unit tests cover config, HTTP parsing and ranges, SSDP replies, DLNA XML
@@ -105,7 +105,7 @@ Rust 1.98 or newer:
 rustup target add aarch64-unknown-linux-musl
 cargo build --release --target aarch64-unknown-linux-musl
 ./build-deb.sh
-sudo apt install ./cpz-beam_0.1.0_arm64.deb
+sudo apt install ./cpz-beam_0.1.1_arm64.deb
 ```
 
 The package installs `/usr/share/APPLaunch/bin/cpz-beam` (the app and its
