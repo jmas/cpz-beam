@@ -1,0 +1,12 @@
+Package: cpz-beam
+Version: 0.1.0
+Architecture: arm64
+Maintainer: Olex Maslakov <90701+jmas@users.noreply.github.com>
+Homepage: https://github.com/jmas/cpz-beam
+Section: APPLaunch
+Priority: optional
+Description: Share folders with TVs and phones on the CardputerZero
+ Beam shares a folder's videos, music and photos on the local network.
+ TVs and phones find it as a DLNA media server, and any browser can open
+ the address shown in the app. It keeps sharing behind other apps and
+ while the screen is off.

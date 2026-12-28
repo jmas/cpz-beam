@@ -1,0 +1,38 @@
+{
+  "package_name": "cpz-beam",
+  "version": "0.1.0",
+  "app_name": "Beam",
+  "bin_name": "cpz-beam",
+  "description": "Share folders with TVs and phones on the CardputerZero",
+  "store": {
+    "summary": "Share a folder's videos with TVs, phones and computers on Wi-Fi.",
+    "description": "Beam shares a folder's videos, music and photos on your local network.\n\nPick one or more folders on the CardputerZero. TVs and DLNA clients on the same Wi-Fi find Beam by name in their media list and play files straight from the card. Any phone or computer on the network can open the address shown on the Server page (or scan its QR code) in a browser and play the same files.\n\n- Shares videos, music and photos from one or more folders, keeping folders as they are on disk.\n- Runs behind another app and while the screen is off, so playback keeps going.\n- Device name and port can be changed in Settings.\n- No root, no accounts, no cloud, no analytics. Only devices on the same local network can connect.",
+    "categories": [
+      "Media"
+    ],
+    "screenshots": [
+      "store/home.png",
+      "store/folders.png",
+      "store/server.png",
+      "store/settings.png",
+      "store/remove-dialog.png"
+    ],
+    "icon": "icon.png",
+    "license": "MIT",
+    "source_repo": "https://github.com/jmas/cpz-beam",
+    "author": {
+      "github": "jmas",
+      "display_name": "Olex Maslakov"
+    },
+    "share_code": "BMSR",
+    "permissions": {
+      "camera": false,
+      "microphone": false,
+      "imu": false,
+      "network": true,
+      "additional_hardware": false,
+      "background_service": false,
+      "external_display": false
+    }
+  }
+}

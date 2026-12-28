@@ -1,0 +1,35 @@
+[package]
+name = "cpz-beam"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.98"
+license = "MIT"
+description = "Beam: share folders with TVs and phones on the CardputerZero"
+publish = false
+
+[lib]
+name = "cpz_beam"
+path = "src/lib.rs"
+
+[[bin]]
+name = "cpz-beam"
+path = "src/main.rs"
+
+[dependencies]
+gh0st-app = { git = "https://github.com/therezor/CardPuterZeroOS", branch = "sdk-v1" }
+libc = "0.2"
+
+# Gh0st's own profile: small code, one unit, no symbols, for a 512 MB device.
+[profile.release]
+opt-level = "s"
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
+incremental = false
+
+# The mockups double as fixtures: `cargo test` draws every scene under the
+# design lint.
+[[example]]
+name = "mockups"
+test = true
